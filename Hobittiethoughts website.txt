@@ -1,0 +1,20 @@
+
+Hobittiethoughts - Static site (Cozy + Metal undertone)
+-----------------------------------------------------
+Files included: index.html, hobittiethoughts.html, artists.html, mountains.html, contact.html, styles.css
+
+To preview locally:
+1) Open index.html in your browser.
+
+To publish on GitHub Pages:
+1) Create a new GitHub repository (public) named: <your-username>.github.io OR any repo name.
+2) Upload the files from this zip into the repository root.
+3) If you use repo named <your-username>.github.io, the site will be at:
+   https://<your-username>.github.io
+   Otherwise, go to repo Settings → Pages → Source → choose branch main and / (root), save.
+4) After a minute or two the site should be live. If you want I can provide the exact HTML edits to connect to a custom domain.
+
+To deploy with Netlify (alternative):
+1) Create a Netlify account, drag-and-drop this folder in Sites → New site from drag & drop.
+
+Need help? Reply and I will guide you step-by-step.
